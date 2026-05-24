@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Ajouts pour la génération d'historique Git
+.sources_tmp/
+pac-ecole-sources.zip
+build_git_history.py
+.commit_msg.tmp
+*.pyc
